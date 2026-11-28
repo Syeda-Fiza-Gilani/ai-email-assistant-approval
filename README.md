@@ -4,7 +4,7 @@ An n8n workflow that reads new Gmail emails, summarizes them with Google Gemini,
 
 <img width="1444" height="574" alt="Workflow screenshot" src="https://github.com/user-attachments/assets/9d73885c-4eeb-4f80-a1e0-0aa43fb01864" />
 
-## How It Works
+## How It Works      
 1. The Gmail trigger picks up a new incoming email
 2. The HTML body is converted to Markdown, which gives the AI cleaner text and uses fewer tokens
 3. Gemini summarizes the email
